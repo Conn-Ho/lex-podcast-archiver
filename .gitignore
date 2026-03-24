@@ -1,0 +1,19 @@
+# Downloaded podcast data (large media files)
+Lex_Fridman_Podcasts_HQ/
+
+# Python virtual environment
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyc
+
+# OS files
+.DS_Store
+
+# Temp files
+*.tmp
+temp_video.*
